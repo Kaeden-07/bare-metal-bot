@@ -1,4 +1,4 @@
-# BareCord
+# Bare-Metal Bot
 
 A dependency-minimal Discord bot written in C, implementing HTTP, WebSocket, JSON, and Discord's Gateway from scratch.
 The purpose of this project is to explore low level networking and protocol implementation instead of relying on existing high level libraries.
